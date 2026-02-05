@@ -47,7 +47,6 @@ public class SocketReader implements Closeable {
             read();
             return baos.toByteArray();
         } catch (IOException | NullPointerException e) {
-            System.err.println("HI");
             System.err.println(e.getMessage());
         }
         return StringUtil.ERROR_MARKER.getBytes();
